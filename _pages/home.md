@@ -13,11 +13,12 @@ IWPT 2027 continues the tradition of biennial meetings of [SIGPARSE](https://www
 IWPT addresses all aspects of computational structural analysis of natural language. For a non-exhaustive list of specific topics, please see the [call for papers](/iwpt2027/cfp).
 
 
-### Important Dates (managed by SyntaxFest(https://syntaxfest.github.io/syntaxfest27/)
+### Important Dates 
 
+|(managed by [SyntaxFest](https://syntaxfest.github.io/syntaxfest27/)|
 | Submission deadline: | April 22, 2027 | 
 | Notification of acceptance: | June 3, 2027 |      
-| Camera-ready versions due: TBA | 
+| Camera-ready versions due: | TBA | 
 | Conference: | August 30 to September 3, 2027 |
 
 &nbsp; 

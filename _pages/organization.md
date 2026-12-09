@@ -10,7 +10,7 @@ permalink: /organization
 
 ### IWPT Organizers
 
-- [Miryam de Lhoneux] (https://people.cs.kuleuven.be/~miryam.delhoneux/)
+- [Miryam de Lhoneux](https://people.cs.kuleuven.be/~miryam.delhoneux/)
 - [Kenji Sagae](https://compling.ucdavis.edu/sagae)
 
 

@@ -22,7 +22,8 @@ technologies.  IWPT 2027 will be the 19th conference in a series that
 started in 1989.  The conference will be held as one of the events in
 SyntaxFest 2027 in Prague, August 30 to September 3, 2027.
 
-~~The paper submission deadline for IWPT 2027 is April 22, 2027 (anywhere on Earth).~~ 
+The paper submission deadline for IWPT 2027 is April 22, 2027 (anywhere on Earth).
+
 All submissions to SyntaxFest 2027 events, including IWPT 2027, should be made directly to SyntaxFest. Submissions details and the full IWPT 2027 call for papers are in the shared [SyntaxFest call](https://syntaxfest.github.io/syntaxfest27/calls.html).
  
 &nbsp;
@@ -62,6 +63,6 @@ including but not limited to:
 
 #### Organizers
 
-+ [Miryam de Lhoneux] (https://people.cs.kuleuven.be/~miryam.delhoneux/)
++ [Miryam de Lhoneux](https://people.cs.kuleuven.be/~miryam.delhoneux/)
 + [Kenji Sagae](https://compling.ucdavis.edu/sagae)
 
