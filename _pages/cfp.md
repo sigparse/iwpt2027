@@ -52,12 +52,10 @@ including but not limited to:
 + Combining distributional and symbolic signals for linguistic
   structure prediction
 + Multilingual and Universal Parsing
-+ Parsing typologically different languages
++ Parsing typologically diverse languages
 + Parsing low-resource languages and cross-lingual or domain transfer
 + Analysis of deep learning models to probe their level of linguistic
   analysis
-+ Integrating morphology via character-based models, subword
-  embeddings, and beyond
 
 &nbsp;
 
