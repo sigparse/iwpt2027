@@ -1,0 +1,70 @@
+IWPT 2027: The 19th International Conference on Parsing Technologies
+SyntaxFest 2027, Prague, August 30 to September 3, 2027
+
+https://www.sigparse.org/iwpt2027
+
+CALL FOR PAPERS
+
+The ACL Special Interest Group on Natural Language Parsing (SIGPARSE)
+invites paper submissions to its biennial conference on parsing
+technologies.  IWPT 2027 will be the 19th conference in a series that
+started in 1989.  The conference will be held as one of the events in
+SyntaxFest 2027 in Ljubljana, August 30 to September 3, 2027.
+
+The paper submission deadline for IWPT 2027 is April 22, 2027.
+
+
+INVITED TALK
+
++ TBA
+
+TOPICS
+
+IWPT addresses all aspects of structural analysis of natural language,
+including but not limited to:
+
++ Parsing of natural language (phonological, morphological, syntactic,
+  semantic, discourse, etc.)
++ Formal models and algorithms for recognition, parsing and
+  transduction
++ Machine learning techniques for syntax and parsing
++ Complexity of languages, models and algorithms
++ Learning of recursive structure (linguistic/latent)
++ Parsing in machine translation (synchronous parsing; alignment by
+  parsing; translation by parsing, etc.)
++ Cognitive models of language processing
++ Multilingual and multimodal perspectives on syntax and parsing
++ Domain and genre adaptation, portability and robustness of parsing
+  systems
++ Practical applications of parsing technology
++ Parser evaluation (across languages and frameworks)
++ Neural Network Models for linguistic structure predictions
++ Combining distributional and symbolic signals for linguistic
+  structure prediction
++ Multilingual and Universal Parsing, Parsing typologically different
+  languages
++ Parsing low-resource languages and cross-lingual or domain transfer
++ Unblackboxing deep learning models to probe their level of linguistic
+  analysis
++ Integrating morphology via character-based models, subword
+  embeddings, and beyond
+
+
+SCHEDULE
+
++ April 27, 2027: Paper submission deadline
++ June 3, 2027: Notification of acceptance
++ August 30 to September 3, 2027: Conference (part of SyntaxFest)
+
+All deadlines are 11.59 pm UTC -12h (“anywhere on Earth”).
+
+
+SUBMISSIONS
+
+IWPT 2027 is part of SyntaxFest 2027. All events share one submission process; see the shared Calls page for the submission format and rules.
+
+
+IWPT Chairs
+
++ Miryam de Lhoneux (https://people.cs.kuleuven.be/~miryam.delhoneux/) 
++ Kenji Sagae (https://compling.ucdavis.edu/sagae)
