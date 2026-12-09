@@ -15,10 +15,10 @@ IWPT addresses all aspects of computational structural analysis of natural langu
 
 ### Important Dates 
 
-|(managed by [SyntaxFest](https://syntaxfest.github.io/syntaxfest27/)|
+|(managed by [SyntaxFest](https://syntaxfest.github.io/syntaxfest27/))|
 | Submission deadline: | April 22, 2027 | 
 | Notification of acceptance: | June 3, 2027 |      
-| Camera-ready versions due: | TBA | 
+| Camera-ready versions due: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | TBA | 
 | Conference: | August 30 to September 3, 2027 |
 
 &nbsp; 
