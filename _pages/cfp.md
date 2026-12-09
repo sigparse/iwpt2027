@@ -30,7 +30,7 @@ All submissions to SyntaxFest 2027 events, including IWPT 2027, should be made d
 
 #### TOPICS
 
-IWPT addresses all aspects of structural analysis of natural language,
+IWPT addresses all aspects of structural analysis of natural language through computational approaches,
 including but not limited to:
 
 + Parsing of natural language (phonological, morphological, syntactic,
@@ -48,13 +48,13 @@ including but not limited to:
   systems
 + Practical applications of parsing technology
 + Parser evaluation (across languages and frameworks)
-+ Neural Network Models for linguistic structure predictions
++ Neural Network Models for linguistic structure prediction
 + Combining distributional and symbolic signals for linguistic
   structure prediction
-+ Multilingual and Universal Parsing, Parsing typologically different
-  languages
++ Multilingual and Universal Parsing
++ Parsing typologically different languages
 + Parsing low-resource languages and cross-lingual or domain transfer
-+ Unblackboxing deep learning models to probe their level of linguistic
++ Analysis of deep learning models to probe their level of linguistic
   analysis
 + Integrating morphology via character-based models, subword
   embeddings, and beyond
